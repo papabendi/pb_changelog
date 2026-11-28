@@ -1,5 +1,5 @@
 
-<img width="962" height="272" alt="PB Development Logo Long - Transparent" src="https://github.com/user-attachments/assets/a49241a9-7ba3-4260-8588-5908caceba28" />
+<img width="962" height="272" alt="PB Development Logo Long - Transparent" src="https://github.com/user-attachments/assets/3b48b782-f444-4f56-ba15-f5cd3d987fc9" />
 
 # PB Changelog [Standalone / All Frameworks]
 ## Changelog Script for FiveM
